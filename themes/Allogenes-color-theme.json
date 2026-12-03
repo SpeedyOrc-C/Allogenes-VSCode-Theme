@@ -68,7 +68,7 @@
 		"tab.activeBackground": "#ebe4d8",
 		"tab.activeForeground": "#3b4255",
 		"tab.inactiveBackground": "#48536633",
-		"tab.inactiveForeground": "#ebe4d8",
+		"tab.inactiveForeground": "#3b4255",
 		"tab.border": "#8d867a",
 		
 		"toolbar.activeBackground": "#ebe4d8",
@@ -104,11 +104,11 @@
 		"editorGroupHeader.tabsBorder": "#0000",
 		"editorGroupHeader.tabsBackground": "#d4bc8d",
 		"editorLineNumber.activeForeground": "#3b4255",
-		"editorLineNumber.foreground": "#d4bc8d",
+		"editorLineNumber.foreground": "#786d5b",
 		"editorCursor.background": "#ebe4d8",
 		"editorCursor.foreground": "#3b4255",
 		"editor.selectionBackground": "#d4bc8d",
-		"editor.selectionForeground": "#d4bc8d",
+		"editor.selectionForeground": "#3b4255",
 		"editor.selectionHighlightBackground": "#48536644",
 		"editor.lineHighlightBackground": "#ebe4d8",
 
@@ -158,6 +158,39 @@
 		"statusBar.debuggingBackground": "#d4bc8d",
 		"statusBar.debuggingForeground": "#3b4255",
 
+		"chat.requestForeground": "#3b4255",
+		"activityBarTop.foreground": "#3b4255",
+		"editorStickyScroll.background": "#f4efe7",
+		"inlineChatInput.background": "#f4efe7",
+		"inlineChat.background": "#ebe4d8",
+		"panel.background": "#ebe4d8",
+		"editorStickyScrollHover.background": "#ebe4d8",
+		"chat.requestBackground": "#ebe4d8",
+		"editorInlayHint.background": "#ebe4d8",
+		"inlineChat.border": "#8d867a",
+		"panel.border": "#8d867a",
+		"chat.requestBorder": "#8d867a",
+		"editorStickyScroll.border": "#8d867a",
+		"agentSessionNeedsInput.foreground": "#795938",
+		"panelTitle.activeBorder": "#795938",
+		"activityBarTop.activeBorder": "#795938",
+		"editorGhostText.foreground": "#485366",
+		"editorInlayHint.foreground": "#485366",
+		"activityBarTop.inactiveForeground": "#485366",
+		"inlineChatDiff.inserted": "#677c4633",
+		"diffEditor.insertedLineBackground": "#677c4633",
+		"inlineChatDiff.removed": "#e5445f22",
+		"diffEditor.removedLineBackground": "#e5445f22",
+	},
+	"semanticHighlighting": true,
+	"semanticTokenColors": {
+		"type": "#244d94",
+		"function.defaultLibrary": "#536737",
+		"number": "#244d94",
+		"string": "#795938",
+		"*.deprecated": {
+			"strikethrough": true
+		}
 	},
 	"tokenColors": [
 		{

@@ -6,4 +6,9 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+## [1.4.0]
+
+- Extend the gold and blue palette to chat, inline edits, sticky scroll, and inlay hints.
+- Add semantic highlighting and improve selection, line number, and inactive tab contrast.
+
 - Initial release
