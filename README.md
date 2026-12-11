@@ -1,16 +1,10 @@
 # Allogenes
 
-Colour theme inspired by Genshin Impact.
-It is a rarely-seen duo-tone theme with a gold and blue colour scheme.
+Duo-tone colour theme inspired by Genshin Impact.
 
-[Repository on GitHub](https://github.com/SpeedyOrc-C/Allogenes-VSCode-Theme)
+VSCode's default theme used to be duo-tone, using a dark background for menu bar, but now it's not.
 
-It should work fine now, but I'm still working on it. 
+[Repository](https://github.com/SpeedyOrc-C/Allogenes-VSCode-Theme)
 
---------------------------------------------------------------------------------
+<a href="https://www.buymeacoffee.com/speedyorc.chen" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
-基于原神配色的主题。采用了其他主题不常使用的双色，使用了反差较大的金色与蓝色。
-
-[GitHub 仓库](https://github.com/SpeedyOrc-C/Allogenes-VSCode-Theme)
-
-现在应该看起来还可以，但是我仍在继续修改。
