@@ -2,7 +2,7 @@
   "name": "allogenes",
   "displayName": "Allogenes",
   "description": "Duo-tone colour theme inspired by Genshin Impact.",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "publisher": "Chen-Zhanming",
   "engines": {
     "vscode": "^1.150.0"
