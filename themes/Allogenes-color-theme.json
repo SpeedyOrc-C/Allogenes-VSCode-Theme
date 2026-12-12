@@ -73,9 +73,9 @@
 		"list.focusHighlightForeground": "#3b4255",
 		"list.focusOutline": "#ce9f6f",
 		"list.highlightForeground": "#ce9f6f",
-		"list.hoverBackground": "#fff",
+		"list.hoverBackground": "#f4efe7",
 		"list.hoverForeground": "#3b4255",
-		"list.inactiveSelectionBackground": "#fff",
+		"list.inactiveSelectionBackground": "#f4efe7",
 		"list.inactiveSelectionForeground": "#3b4255",
 		"list.inactiveSelectionIconForeground": "#3b4255",
 		"menu.background": "#ebe4d8",
@@ -102,6 +102,8 @@
 		"statusBar.debuggingBackground": "#d4bc8d",
 		"statusBar.debuggingForeground": "#3b4255",
 		"statusBar.noFolderBackground": "#8d867a",
+		"tab.activeBorderTop": "#244d94",
+		"tab.border": "#8d867a",
 		"tab.inactiveBackground": "#d4bc8d",
 		"textLink.activeForeground": "#9f7a56",
 		"textLink.foreground": "#9f7a56",
@@ -112,34 +114,45 @@
 		"titleBar.inactiveForeground": "#ebe4d8dd",
 		"toolbar.activeBackground": "#ebe4d8",
 		"toolbar.hoverBackground": "#ebe4d8",
-		"widget.border": "#d4bc8d",
+		"widget.border": "#d4bc8d"
 	},
 	"name": "Allogenes",
+	"semanticHighlighting": true,
 	"tokenColors": [
 		{
+			"scope": "keyword.control",
+			"settings": {
+				"foreground": "#e5445f"
+			}
+		},
+		{
+			"scope": "keyword.other",
+			"settings": {
+				"foreground": "#9f7a56"
+			}
+		},
+		{
 			"scope": [
-				"meta.class",
-				"meta.function"
+				"entity.name.class",
+			],
+			"settings": {
+				"fontStyle": "bold",
+				"foreground": "#3b4255"
+			}
+		},
+		{
+			"scope": [
+				"entity.name.function",
+				"meta.function-call.generic"
 			],
 			"settings": {
 				"foreground": "#244d94"
 			}
 		},
 		{
-			"scope": [
-				"keyword.control"
-			],
+			"scope": "entity.name.type",
 			"settings": {
-				"foreground": "#e5445f"
-			}
-		},
-		{
-			"scope": [
-				"entity.name"
-			],
-			"settings": {
-				"fontStyle": "bold",
-				"foreground": "#3b4255"
+				"fontStyle": "bold"
 			}
 		},
 		{
@@ -181,7 +194,7 @@
 		{
 			"scope": [
 				"punctuation.separator",
-				"keyword.operator"
+				"keyword.operator",
 			],
 			"settings": {
 				"foreground": "#8d867a"
